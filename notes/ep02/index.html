@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP.02 | AI, 37, 68과 창의성 - 레퍼런스 노트</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #FBFAF7;
+      --ink: #27231F;
+      --muted: #706A62;
+      --line: #E7E0D8;
+      --accent: #ECCBF8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.78;
+    }
+    .page {
+      width: min(100% - 32px, 680px);
+      margin: 0 auto;
+      padding: 42px 0 34px;
+    }
+    header {
+      border-top: 3px solid var(--accent);
+      padding-top: 22px;
+      margin-bottom: 34px;
+    }
+    .room {
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0;
+      margin: 0 0 12px;
+    }
+    h1, h2, h3, h4, h5, h6, blockquote {
+      font-family: "Gowun Batang", "Apple SD Gothic Neo", "Noto Serif KR", Georgia, serif;
+    }
+    h1 {
+      font-size: clamp(30px, 9vw, 44px);
+      line-height: 1.22;
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    main h2 {
+      font-size: 23px;
+      line-height: 1.42;
+      margin: 42px 0 14px;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+    p { margin: 0 0 18px; }
+    blockquote {
+      margin: 24px 0;
+      padding: 2px 0 2px 18px;
+      border-left: 3px solid var(--accent);
+      color: #3A332F;
+      font-size: 18px;
+      line-height: 1.92;
+    }
+    blockquote p { margin-bottom: 12px; }
+    blockquote p:last-child { margin-bottom: 0; }
+    ul, ol {
+      margin: 0 0 22px;
+      padding-left: 22px;
+    }
+    li { margin: 0 0 9px; }
+    a {
+      color: #5D3C66;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    p > a:first-child:last-child,
+    p:has(a) {
+      font-size: 14px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 32px 0;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 44px;
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: inherit; }
+    @media (max-width: 520px) {
+      .page {
+        width: min(100% - 24px, 680px);
+        padding-top: 28px;
+      }
+      blockquote {
+        font-size: 17px;
+        padding-left: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="room">Soph's Room</p>
+      <h1>EP.02 | AI, 37, 68과 창의성 - 레퍼런스 노트</h1>
+      <p class="subtitle">이 회차를 준비하며 읽고 확인한 자료들</p>
+    </header>
+    <main>
+      <h2>대국의 기본 사실</h2>
+      <p>구글 딥마인드 챌린지 매치. 2016년 3월 9일~15일, 서울. 최종 알파고 4승 1패. 4국(3월 13일)은 이세돌이 백으로 180수 불계승 - 인간이 알파고에 거둔 유일한 승리. 구글은 4국의 78수가 나올 확률을 0.007%로 계산했다.</p>
+      <h2>37수: 기계가 둔 수 (2국, 2016-03-10)</h2>
+      <p>이세돌, 다큐멘터리 〈알파고〉(2017, 그렉 코스 연출) 인터뷰에서:</p>
+      <blockquote><p>&quot;알파고는, 사실은 확률적 계산을 하고, 그냥 이기기 위한 머신에 불과하다고 생각을 했었는데, 그 수를 보는 순간, &#x27;아니구나, 충분히 알파고도 창의적이다. 정말 바둑의 아름다움을 잘 표현한 수고 굉장히 창의적인 수였다&#x27;&quot;</p></blockquote>
+      <p>- <a href="https://brunch.co.kr/@byoungchaneum/8">다큐 〈알파고〉 전사 참조 (브런치, 음병찬)</a></p>
+      <p>3국 패배 직후 기자회견 (시리즈 전패가 확정된 날):</p>
+      <blockquote><p>&quot;이세돌이 진 것이지 인간이 진 것이 아니다.&quot;</p><p>&quot;알파고도 완벽하지는 않은 것 같다.&quot;</p></blockquote>
+      <p>- <a href="https://www.korea.kr/news/policyNewsView.do?newsId=148810938">대한민국 정책브리핑, 김성룡 9단 기고 (2016-03-16)</a> - 두 번째 문장을 당시 기자들이 놓쳤다는 지적과 함께. 이 발언이 4국 승리의 복선이었다.</p>
+      <p>10년 뒤, 허사비스와의 재회 자리에서:</p>
+      <blockquote><p>&quot;AI 이후 바둑의 기본 개념 자체가 바뀌었다&quot;</p><p>&quot;알파고를 보며 우리가 더 넓은 세계를 보지 못하고 있었다는 걸 느꼈다&quot;</p></blockquote>
+      <ul><li><a href="https://www.newspim.com/news/view/20260429000818">뉴스핌 (2026-04-29)</a> - 같은 자리에서 허사비스: &quot;37수는 AI의 창의성을, 이세돌 9단의 78수는 인간의 직관을 보여준 장면이었다&quot;</li></ul>
+      <h2>68수와 78수 - &quot;꼼수&quot; 고백</h2>
+      <p>2016년 3월 13일 밤, 4국 승리 직후:</p>
+      <blockquote><p>&quot;정말 무엇과도 바꾸지 않을, 값어치를 매길 수 없는 1승&quot;</p></blockquote>
+      <p>- <a href="https://www.khan.co.kr/article/201603132256585">경향신문 (2016-03-13) &quot;인간 승리…이세돌, 초읽기 속 초인적 집중력&quot;</a> · <a href="https://imnews.imbc.com/replay/2016/nwdesk/article/3899805_30244.html">MBC 뉴스데스크 (2016-03-13) &quot;&#x27;인간의 승리&#x27;, 알파고 무너뜨린 이세돌에 세계가 찬사&quot;</a></p>
+      <p>2019년 11월, 은퇴 인터뷰: 고백의 최초 시점:</p>
+      <blockquote><p>&quot;한마디로 꼼수다. 원래는 안되는 수다. 하지만 꼼수에 대한 학습이 덜 된 알파고에 버그가 생겨 행운의 1승을 거둘 수 있었다.&quot;</p><p>&quot;요즘 중국의 AI &#x27;절예&#x27;가 진 바둑을 봐도 버그로 의심되는 착점들이 더러 있다.&quot;</p></blockquote>
+      <p>- <a href="https://www.khan.co.kr/article/201911270600035">경향신문 (2019-11-27)</a></p>
+      <p>2025년 8월, 대국 약 10년 만의 회고 - &quot;신의 한 수&quot;의 구조적 해체:</p>
+      <blockquote><p>&quot;세 번의 패배로 알파고의 장단점을 파악했다. 초반은 아예 상대가 안 되고 종반도 계산의 영역이어서 불리하다는 걸 알았다. 4국에선 중반전으로 넘어갈 때 예상 외의 수를 둬 오류를 일으키려고 했다.&quot;</p><p>&quot;그 노림수가 68수다. 인간과의 대국이었으면 두면 안 되는 수였다.&quot;</p><p>&quot;그 후속 수단으로 78수가 나왔고, 결국 치명적인 버그가 발생했다. 68수부터 78수까지 다 꼼수였다.&quot;</p></blockquote>
+      <p>- <a href="https://v.daum.net/v/20250822050153568">중앙일보 [더 인터뷰] (2025-08-22)</a></p>
+      <blockquote><p>&quot;이상한 수였죠. 그건 최선의 수, 정수(이치에 맞는 올바른 수)가 아니에요. 그걸 알면서도 그렇게 갔습니다. 버그를 일으켜서 이긴다는 건 어떻게 보면 제 바둑관, 철학에 완전히 어긋나는 방식이었어요.&quot;</p></blockquote>
+      <p>- <a href="https://www.hankyung.com/article/202508263666i">한국경제 [설지연의 독설] (2025-08-27)</a></p>
+      <p>2026년 4월, 방송 대담에서:</p>
+      <blockquote><p>&quot;정상적인 방법으론 이기기 힘들겠다고 생각해서 버그를 유도하는 수를 뒀다. 제가 프로 생활만 24년, 바둑을 배운 지 30년 이상이었는데 제가 정수가 아닌 꼼수를 택한 건 처음이었다&quot;</p></blockquote>
+      <p>5국을 왜 그렇게 두지 않았느냐는 질문에:</p>
+      <blockquote><p>&quot;그때 이겨도 2승 3패가 되는 건데 정공법으로 대국에 임했다&quot;</p></blockquote>
+      <p>- <a href="https://www.starnewskorea.com/broadcast-show/2026/04/08/2026040820582487064">MBC &#x27;손석희의 질문들&#x27; 발언 리캡 (스타뉴스, 2026-04-08)</a></p>
+      <p>같은 사람, 같은 수 - 2016년의 &quot;값어치를 매길 수 없는 1승&quot;과 2025년의 &quot;다 꼼수였다&quot; 사이에 9년이 있다.</p>
+      <h2>은퇴 - &quot;나의 세상이 무너졌다&quot;</h2>
+      <blockquote><p>&quot;그런 점이 전혀 작용하지 않았다면 거짓말이겠지만, 그보다는 AI라는 절대 넘을 수 없는 장벽 앞에서 느끼는 허무와 좌절 같은 것이 보다 직접적인 이유다.&quot;</p></blockquote>
+      <p>- <a href="https://www.khan.co.kr/article/201911270600035">경향신문 (2019-11-27)</a></p>
+      <blockquote><p>&quot;저는 바둑을 예술로 배웠다&quot; / &quot;둘이서 만들어 가는 하나의 작품, 이런 식으로 배웠는데 지금 과연 그런 것이 남아 있는지&quot;</p></blockquote>
+      <p>- <a href="https://www.hankookilbo.com/News/Read/201911271141024223">한국일보 (2019-11-27), TBS 라디오 발언 정리</a></p>
+      <blockquote><p>&quot;제 은퇴는 선택이 아니었다는 거예요. 가장 큰 이유는 &#x27;내 필요성이 사라졌다&#x27;는 겁니다.&quot;</p><p>&quot;바둑에 있어서 컴퓨터 따위가 나보다 우위에 있다면 나의 세상이 무너지는 것과 진배없었다. 그리고 나의 세상이 무너졌다&quot;</p><p>&quot;최소한 어느 시점까지는 스스로 만들어가야 예술이라고 부를 수 있는데, 정답지를 보듯 따라 두어버리면 그건 더 이상 예술이 아니죠.&quot;</p></blockquote>
+      <p>- <a href="https://www.hankyung.com/article/202508263666i">한국경제 [설지연의 독설] (2025-08-27)</a> - 가운데 인용은 회고록 문장을 기사가 인용한 것.</p>
+      <h2>함께 보기</h2>
+      <ul><li>다큐멘터리 〈알파고〉 (2017, 그렉 코스 연출) - 구글 딥마인드 챌린지 매치를 다룬 다큐</li><li>이세돌 회고록, 《이세돌, 인생의 수읽기》 (2025)</li><li>장강명 르포, 《먼저 온 미래 - AI 이후의 세계를 경험한 사람들》 (동아시아, 2025) - 알파고 이후 바둑계의 대변혁을 취재한 논픽션</li></ul>
+    </main>
+    <footer>Soph's Room</footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EP.03 | AI 시대, 공부 - 함께 읽기</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #FBFAF7;
+      --ink: #27231F;
+      --muted: #706A62;
+      --line: #E7E0D8;
+      --accent: #ECCBF8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.78;
+    }
+    .page {
+      width: min(100% - 32px, 680px);
+      margin: 0 auto;
+      padding: 42px 0 34px;
+    }
+    header {
+      border-top: 3px solid var(--accent);
+      padding-top: 22px;
+      margin-bottom: 34px;
+    }
+    .room {
+      color: var(--muted);
+      font-size: 13px;
+      letter-spacing: 0;
+      margin: 0 0 12px;
+    }
+    h1, h2, h3, h4, h5, h6, blockquote {
+      font-family: "Gowun Batang", "Apple SD Gothic Neo", "Noto Serif KR", Georgia, serif;
+    }
+    h1 {
+      font-size: clamp(30px, 9vw, 44px);
+      line-height: 1.22;
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    main h2 {
+      font-size: 23px;
+      line-height: 1.42;
+      margin: 42px 0 14px;
+      font-weight: 600;
+      letter-spacing: 0;
+    }
+    p { margin: 0 0 18px; }
+    strong { font-weight: 650; }
+    code {
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: #F1EBF3;
+      font-family: "SFMono-Regular", Consolas, monospace;
+      font-size: 0.92em;
+    }
+    blockquote {
+      margin: 24px 0;
+      padding: 2px 0 2px 18px;
+      border-left: 3px solid var(--accent);
+      color: #3A332F;
+      font-size: 18px;
+      line-height: 1.92;
+    }
+    blockquote p { margin-bottom: 12px; }
+    blockquote p:last-child { margin-bottom: 0; }
+    ul, ol {
+      margin: 0 0 22px;
+      padding-left: 22px;
+    }
+    li { margin: 0 0 9px; }
+    a {
+      color: #5D3C66;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    p > a:first-child:last-child,
+    p:has(a) {
+      font-size: 14px;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 32px 0;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      margin-top: 44px;
+      padding-top: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    footer a { color: inherit; }
+    @media (max-width: 520px) {
+      .page {
+        width: min(100% - 24px, 680px);
+        padding-top: 28px;
+      }
+      blockquote {
+        font-size: 17px;
+        padding-left: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <p class="room">Soph's Room</p>
+      <h1>EP.03 | AI 시대, 공부 - 함께 읽기</h1>
+      <p class="subtitle">이 회차를 준비하며 읽고 확인한 자료들</p>
+    </header>
+    <main>
+      <p>이번 주차에 인용한 개념들의 목록.</p>
+      <h2>1. P = NP?</h2>
+      <p>열두 자리 비밀번호는 누가 알려주면 로그인 한 번으로 확인할 수 있습니다. 모르는 상태에서 찾으려면 가능한 조합을 뒤져야 하고요.</p>
+      <p>확인과 발견의 차이를 보여주는 비유일 뿐, 비밀번호가 P와 NP의 관계를 증명한다는 얘기는 아닙니다.</p>
+      <p>P vs NP가 묻는 것은 이겁니다. 제시된 답을 효율적으로 검증할 수 있는 모든 문제는 답도 효율적으로 찾을 수 있는가. P=NP라면 그렇다는 뜻이고, 아직 증명도 반증도 되지 않았습니다. 효율적이라는 말은 다항 시간이라는 분류 기준이지, 체감 난이도나 실제 시간이 같다는 뜻은 아닙니다.</p>
+      <p>AI가 후보 답을 수십 개씩 내놓는 시대입니다. 그중 하나를 평가하는 일과 돌파구를 처음 찾는 일은 같은 작업일까요.</p>
+      <h2>2. TRIZ</h2>
+      <p>비행기 바퀴는 이착륙에는 필요하지만 비행 중에는 공기 저항을 만듭니다. 바퀴를 작게 만드는 건 타협이죠. 접어 넣으면 조건이 시간을 따라 갈라집니다. 착륙할 때는 있고, 비행할 때는 없습니다.</p>
+      <p>TRIZ는 특허에서 반복되는 해결 패턴을 추려낸 방법론입니다. 하나를 좋게 하면 다른 하나가 나빠지는 모순을 단서로 읽고, 시간이나 공간처럼 조건을 나눠 풉니다.</p>
+      <p>접이식 착륙장치가 TRIZ나 알트슐러에게서 나왔다는 말은 아닙니다. 문제를 보는 축이 바뀌면 모순이 사라지는 모습을 보여주는 예입니다. 이번 회차에서 다른 분야의 멘탈모델을 빌리는 이유도 여기에 있고요.</p>
+      <h2>3. Lingo</h2>
+      <p>법은 점유와 소유를 나눕니다. 친구에게 빌린 우산을 제가 들고 다니면 저는 그 우산을 점유하고 있지만, 소유권은 여전히 친구에게 있죠. 일상 대화에서는 가지고 있다와 내 것이다가 한 덩어리로 쓰이지만, 법은 그 둘을 붙여둘 수 없습니다.</p>
+      <p>링고는 한 분야가 중요하게 여기는 구분을 표시하는 작업 어휘입니다. 프론트엔드의 header, nav bar, hero section을 알면 화면 하나가 역할이 다른 구역들로 나뉘어 보이는 것처럼요.</p>
+      <p>전문가처럼 들리기 위한 말이 아니라, 그 분야가 무엇을 갈라 보는지 배우는 말입니다.</p>
+      <h2>4. 르네상스 프로젝트 W14</h2>
+      <p>르네상스 프로젝트 W14는 정보이론과 계산이론을 다룹니다. 콜모고로프 복잡도는 어떤 대상을 만들어내는 가장 짧은 프로그램의 길이로 복잡함을 잽니다. 여기서 압축은 곧 이해인가라는 질문이 나옵니다.</p>
+      <p>80페이지짜리 판결문을 놓고 봅니다. 쓸 만한 압축은 적용된 법리와 결론을 가른 사실관계, 예외를 남기고 반복되는 서술을 덜어냅니다. 결과를 뒤집는 그 예외가 사라졌다면, 아무리 짧아졌어도 압축은 실패한 겁니다.</p>
+      <p>판결문을 줄이는 일이 콜모고로프 복잡도와 수학적으로 같다는 뜻은 아닙니다. 한 분야의 개념을 다른 문제 위에 렌즈로 얹어 구조를 찾아보는 연습입니다.</p>
+      <p>그래서 W14의 질문이 이렇게 돌아옵니다. 이해한다는 건 80페이지를 다 기억하는 일이 아니라, 왜 그 결론이 나오는지를 다시 세울 수 있는 가장 짧은 구조를 찾아내는 일일까요.</p>
+      <h2>출처</h2>
+      <ul><li><a href="https://www.claymath.org/millennium/p-vs-np/">Clay Mathematics Institute, P vs NP</a></li><li><a href="https://www.aitriz.org/triz">The Altshuller Institute, What is TRIZ?</a></li><li><a href="https://dictionary.cambridge.org/dictionary/english/lingo">Cambridge Dictionary, lingo</a></li></ul>
+    </main>
+    <footer>Soph's Room</footer>
+  </div>
+</body>
+</html>

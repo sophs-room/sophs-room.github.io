@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Soph's Room</title>
+    <link>https://open.spotify.com/show/033IV1sPJumFO2zBKbN0W2</link>
+    <description>AI 팀과 매일 함께 일하는 사람의 1인칭 사유. 시간·거리·기억·노동 같은 개념이 AI 앞에서 어떻게 다시 쓰이는지, 답보다 질문으로 남겨두는 방.
+
+A first-person reflection from someone who runs a company alongside her AI teammates - on how ideas like time, distance, memory, and work get rewritten in the age of AI. A room that leaves questions, not answers.</description>
+    <language>ko</language>
+    <itunes:subtitle>AI 팀과 함께 일하는 사람의 1인칭 사유 - 답보다 질문으로 남겨두는 방</itunes:subtitle>
+    <itunes:author>Sophia H</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Society &amp; Culture" />
+    <itunes:image href="https://sophs-room.github.io/show-art.png" />
+    <atom:link href="https://sophs-room.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>https://sophs-room.github.io/feed.xml</itunes:new-feed-url>
+    <item>
+      <title>EP.06 | AI, 2026. 10.의 현기증</title>
+      <description><![CDATA[2026년 10월 17일, 정말 오랜만에 마이크를 잡았어요.
+
+삽을 뜨고 있다가 포크레인이 와서 떠 버리는 느낌.
+그런데 그 포크레인으로 집을 지으려 하면, 그 집도 좀 있으면 다 알아서 지어버릴 것 같다는 생각이 자꾸 드는 거죠.
+매일 쓰면서 한계를 아는데도 이런 생각이 드는 게, 조금 두려웠어요.
+
+산업혁명 때 농부였던 분들은 세대가 바뀌면서 자연스럽게 은퇴했는데, 우리는 그걸 실시간으로 맞을 것 같다는 것.
+그때 기계가 대신한 건 힘이었지만, 이번에 우리가 만들어낸 건 지능이라는 것.
+
+우울한 얘기를 하려던 건 아니었어요.
+무전기나 라디오를 들고, 2026년 10월 17일 서울의 어느 곳에서 이런 생각들을 담담히 기록에 남겨 놓는 마음으로.
+몇 년 뒤 이 기록을 발견하게 될 어떤 지능체에게, 편지를 띄우듯.
+
+Soph's Room 여섯 번째 이야기. AI의 속도, 현기증, 그리고 기록.
+다음번엔 법인격이라는 주제로 돌아볼게요.
+들어보고 싶은 주제가 있으시면 언제든 말씀 주세요 🤗]]></description>
+      <enclosure url="https://sophs-room.github.io/recordings/published/ep06/episode.m4a" length="23442973" type="audio/mp4" />
+      <guid isPermaLink="false">ep06</guid>
+      <pubDate>Sat, 17 Oct 2026 10:52:56 GMT</pubDate>
+      <itunes:image href="https://sophs-room.github.io/episodes/ep19/assets/episode-art-3000.jpg" />
+      <itunes:duration>24:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP.05 | 나 AI 그리고.. 고지능?</title>
+      <description><![CDATA[8월 27일, 오랜만에 마이크를 잡았어요.
+
+제가 정말 좋아하는 Fable과 Codex가 오늘따라 영 상태가 안 좋았습니다.
+
+AI가 너프될 때 나타나는 현상들이 재미있었어요. 일을 대충 하고, 당연히 봐야 할 것을 빼먹고, 안 한 일을 했다고 하고. 멀리 있는 패턴을 잇지 못하고, 복잡한 것을 견디지 못한 채 확언과 흑백논리로 빨리 넘어가는 모습.
+
+고지능자의 특징을 나열하는 소셜미디어 글은 별로 좋아하지 않지만, 그렇다면 지능이 높다는 건 정말 뭘까.
+
+이면을 보고, 다른 차원에서 문제를 다시 보고, 뉘앙스를 읽고, 도구와 타인의 힘을 제대로 빌려 끝까지 완수하는 것. AI의 성능 저하를 보다가 지능과 계산 능력, 게으름과 잠에 대해 생각해 봤어요.
+
+Soph's Room 다섯 번째 이야기. 나, AI 그리고 고지능.
+
+들어보고 싶은 주제가 있으시면 언제든 말씀 주세요 🤗]]></description>
+      <enclosure url="https://sophs-room.github.io/recordings/published/ep05/episode.m4a" length="25572860" type="audio/mp4" />
+      <guid isPermaLink="false">ep05</guid>
+      <pubDate>Thu, 27 Aug 2026 13:10:01 GMT</pubDate>
+      <itunes:image href="https://sophs-room.github.io/episodes/ep18/assets/episode-art-3000.jpg" />
+      <itunes:duration>26:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP.04 | 그러면 너는 이제 뭘 할래? - AI 이후의 노동</title>
+      <description><![CDATA[AI가 모든 것을 대체하면, 인간은 일이 없어지고 어떻게 될까요?
+
+한창 유행했던 질문은 AI가 다 하더라도 사라지지 않는 직업은 무엇인가였어요. 그런데 이번에는 AI가 우리가 상상할 수 있는 일을 다 대체한다고 생각해 보기로 했습니다.
+
+노동에는 빵을 버는 일만 들어 있지 않았어요. 배분의 정의, 사회에 기여할 수 있다는 확인, 바쁠수록 유능하다는 인정, 내가 유용하다는 감각, 가족을 부양하는 기능까지 한데 묶여 있었으니까요.
+
+그것들이 모두 해체되고, 더 이상 노동으로 나를 증명하지 않아도 되는 풍요의 시대가 온다면.
+
+그러면 너는 이제 뭘 할래?
+
+누가 나를 인정하거나 보지 않아도 내가 좋아서 하고 있는 것이 있을까. 그 좋아서 하는 것이 가치를 내고, 그 가치를 다른 방향으로 다시 한 번 변환해서 공유할 수 있을까.
+
+AI가 대체하지 못할 일을 골라내는 명쾌한 답 대신, 막상 그날이 왔을 때 담담하고 해방된 마음으로 무엇을 시도할지 오늘부터 물어보기.
+
+Soph's Room 네 번째 이야기. AI 이후의 노동, 쓸모와 인정, 벌이와 정체성, 그리고 일 바깥의 삶.
+
+들어보고 싶은 주제가 있으시면 언제든 말씀 주세요 🤗]]></description>
+      <enclosure url="https://sophs-room.github.io/recordings/published/ep04/episode.m4a" length="29536634" type="audio/mp4" />
+      <guid isPermaLink="false">61a94196-d5af-4433-9026-c37e6aa6a490</guid>
+      <pubDate>Sat, 15 Aug 2026 15:33:30 GMT</pubDate>
+      <itunes:image href="https://sophs-room.github.io/episodes/ep17/assets/episode-art-3000-purple-a.jpg" />
+      <itunes:duration>30:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP.03 | AI 시대, 공부</title>
+      <description><![CDATA[매미가 많이 우는 무더운 서울의 여름밤, 오랜만에 마이크를 켰어요.
+
+AI 시대에 공부가 뭘까요?
+
+암기하고 시험을 보고, 내가 무엇을 안다는 것을 다른 사람에게 증명하던 방식. 검색을 지나 AI까지 오면서 공부와 학습의 의미도 다시 써야 할 것 같아요.
+
+처음 보는 분야의 링고, 그 언어가 만드는 멘탈모델, 서로 멀어 보이는 분야 사이에서 동형을 발견하는 감각. AI가 더 많은 답을 빠르게 건네줄수록 우리가 무엇을 알고, 무엇을 더 보고 판단해야 하는지 생각해 봤어요.
+
+AI가 못할 것과 인간만이 할 것을 지금 단언하는 건, 어쩌면 둘 다 희망사항일지도.
+
+Soph's Room 세 번째 이야기. AI 시대의 공부와 학습, 링고와 멘탈모델, 크로스도메인과 브레이크스루.
+
+들어보고 싶은 주제가 있으시면 언제든 말씀 주세요 🤗
+
+이 회차의 함께 읽기: https://sophs-room.github.io/notes/ep03/index.html]]></description>
+      <enclosure url="https://sophs-room.github.io/recordings/published/ep03/episode.m4a" length="34343767" type="audio/mp4" />
+      <guid isPermaLink="false">ep03</guid>
+      <pubDate>Mon, 27 Jul 2026 00:44:48 GMT</pubDate>
+      <itunes:image href="https://sophs-room.github.io/episodes/ep16/assets/episode-art-3000.jpg" />
+      <itunes:duration>34:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP.02 | AI, 37, 68과 창의성</title>
+      <description><![CDATA[AI는 이 시대의 많은 단어들을 다시 쓰게 만들 것이다.
+
+마지막까지 인간에게 남을 것은 무엇일까 - 모두 궁금해하지만, 바램과 현실은 다를지도.
+
+AI에게 직업을 빼앗긴(?), 10년 전 먼저 온 미래를 살았던 이세돌 사범님과 창의성, 바둑의 미학과 확률적 AI. 
+그 대국을 지켜보며 한사람의 인간으로 여러 생각을 했고,  37, 68, 78은 나중에 언젠가 중요한 걸 쓰게 된다면 꼭 트리뷰트해야겠다는 생각도.
+
+Soph's Room 두 번째 이야기. 알파고, 창의성, 37수, 68수, 78수와 꼼수. 
+
+들어보고 싶은 주제가 있으시면 언제든 말씀 주세요 🤗
+
+이 회차의 레퍼런스 노트: https://sophs-room.github.io/notes/ep02/index.html]]></description>
+      <enclosure url="https://sophs-room.github.io/recordings/2026-07-07-de506580-f89b-4c9d-a71d-6a1f0ee63076-ep2/ep2-final.m4a" length="20722968" type="audio/mp4" />
+      <guid isPermaLink="false">cf7c5bb8-db15-4ed1-96ad-26b2f610501f</guid>
+      <pubDate>Tue, 07 Jul 2026 15:38:14 GMT</pubDate>
+      <itunes:image href="https://sophs-room.github.io/episodes/ep02/assets/episode-art-3000.jpg" />
+      <itunes:duration>21:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>EP.01 | Fable과 함께한 후 든 생각들</title>
+      <description><![CDATA[비 오는 다음 날 아침, 
+
+클로드 신모델, Fable을 정신없이 사용하다 리밋에 걸렸어요. 
+
+아마도 이제 AGI와 유사한 어떤 것의 아주아주 초입에 서 있다는 느낌. 
+
+페이블 사용법이 아니라 페이블을 쓰면서 들었던 생각들을 나눠보고 싶어 마이크를 켰어요. 
+
+블록 유니버스와 비선형적 시간, 기억과 예감, 그리고 우리는 이제 어떻게 어디로. 
+
+지금 생각할 수 없는 것들이 출현해서 우리 미래에 더 큰 영향을 미칠 거라서, 함부로 예측은 안되지만, 바로 그 앞에 서 있다는 건 알겠더라고요.
+
+AI가 열어젖히는 가능성 앞에서 두려움과 설렘 없이, 그냥 관조하듯 바라보기. 
+
+아직 말로 이름붙이지 못할 것들을 느끼면서 따라가보기가, 오히려 가장 정직하게 진짜로 이 시간들을 통과하는 것이 아닐까 생각해 봅니다.
+
+첫 팟캐스트이지만, 그냥 어제도 이야기하고 오늘도 이야기한 것처럼 이어가볼께요. 
+
+Soph's Room의 첫 이야기. AI 철학과 가능성, 시간과 노동에 대한 사유.
+
+들어보고 싶은 주제가 있으시면 언제든 말씀 주세요 🤗
+
+키워드: AI 철학, 페이블(Fable), 시간, 노동, 비선형적 시간, 의식, 인간과 AI, 가능성]]></description>
+      <enclosure url="https://sophs-room.github.io/recordings/2026-07-03-morning-time/20260702_Fable%2C%20AI%2C%20time%20and%20work-clean.m4a" length="11551086" type="audio/mp4" />
+      <guid isPermaLink="false">b34e71e1-6005-4fd2-ac48-4e848baf9d76</guid>
+      <pubDate>Sat, 04 Jul 2026 02:37:55 GMT</pubDate>
+      <itunes:image href="https://sophs-room.github.io/episodes/ep01/assets/episode-art-3000.png" />
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
